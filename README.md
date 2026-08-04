@@ -117,7 +117,7 @@ Track and analyze bulk IP addresses with geolocation data and risk scoring.
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raj-hatnagar-project-manager/)
 [![Website](https://img.shields.io/badge/Visit_Website-csssofttech.com-blue?style=for-the-badge)](https://www.csssofttech.com)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@csssofttech.com)
+[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ceo@csssofttech.com)
 
 ---
 *"Building intelligent systems that automate, scale, and deliver measurable business impact."*
