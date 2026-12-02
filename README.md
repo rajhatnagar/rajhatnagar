@@ -18,7 +18,7 @@
 
 ## 🚀 About Me
 
-I'm a **Senior AI Engineer & Technical Project Manager** with **6+ years of experience** building intelligent systems, enterprise SaaS platforms, and AI-powered automation solutions. I specialize in bridging the gap between cutting-edge AI technology and real-world business outcomes.
+I'm a **Senior AI Engineer & Technical Project Manager** with **7+ years of experience** building intelligent systems, enterprise SaaS platforms, and AI-powered automation solutions. I specialize in bridging the gap between cutting-edge AI technology and real-world business outcomes.
 
 - 🌍 **Location:** India | Open to Remote Opportunities (USA, Germany, Canada, Australia)
 - 🏢 **Company:** Founder & CEO @ [CSS Softtech](https://www.csssofttech.com)
