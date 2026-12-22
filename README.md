@@ -79,20 +79,6 @@ I'm a **Senior AI Engineer & Technical Project Manager** with **7+ years of expe
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Raj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajhatnagar&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajhatnagar&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=rajhatnagar&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 ## 🌟 Featured Projects
 
 ### 📧 [BULK-EMAIL-SENDER-PYTHON](https://github.com/rajhatnagar/BULK-EMAIL-SENDER-PYTHON)
